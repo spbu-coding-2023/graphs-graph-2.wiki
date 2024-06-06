@@ -1,1 +1,1 @@
-Welcome to the graphs-graph-2 wiki!
+Welcome to the WUDU wiki!

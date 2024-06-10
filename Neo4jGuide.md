@@ -12,7 +12,7 @@ A: Official "how to create an account" page: https://neo4j.com/docs/aura/platfor
 
 A: You have to create a new instance of a database and save your credentials.
 
-Official "how to create an instance of a database and save my credentials": https://neo4j.com/docs/aura/auradb/getting-started/create-database/
+Official "how to create an instance of a database and save my credentials" page: https://neo4j.com/docs/aura/auradb/getting-started/create-database/
 
 #### Q: Can I use WUDU with Neo4j without an internet connection?
 

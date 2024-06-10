@@ -1,7 +1,7 @@
 ### Which Database is used
 
 WUDU uses [Neo4j AuraDB](https://neo4j.com/docs/aura/auradb/) as a Neo4j database.
-If you have questions on what AuraDB is, or how to use it, you can find your answers [here](https://github.com/spbu-coding-2023/graphs-graph-2/wiki/Neo4jGuide).
+If you have questions on what AuraDB is, or how to use it, you can find your answers [here](https://github.com/spbu-coding-2023/graphs-graph-2/wiki/Neo4jQuestions).
 
 ### Login
 
